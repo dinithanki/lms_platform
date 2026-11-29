@@ -1,5 +1,9 @@
 # LearnSphere LMS Platform
 
+## 🎥 Project Demo
+
+▶️ [Watch Full Project Demo on YouTube](https://youtu.be/WP57oLHemmk)
+
 LearnSphere is a role-based Learning Management System implemented as a React/Vite frontend with five Spring Boot services. It supports course catalogs and content, student enrollment and progress, quizzes and certificates, profile management, and administrator operations.
 
 > The project is under active development. Setup and feature details below reflect the current source and configuration.
